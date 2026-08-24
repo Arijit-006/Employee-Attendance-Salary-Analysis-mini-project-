@@ -1,4 +1,4 @@
-Employee Attendance & Salary Analysis
+## Employee Attendance & Salary Analysis
 
 An Excel-based data analytics mini project focused on analyzing employee attendance, working hours, salaries, overtime, performance, and departmental trends.
 
